@@ -1,6 +1,6 @@
 # Providers
 
-서비스 레지리 팩토리 헬퍼 등 많은 클래스가 프로바이더로 처리됩니다.
+services, repositories, factories, helpers 등 많은 Nest 기본 클래스들이 프로바이더로 쓰일 수 있습니다.
 메인 아이디어는 "의존성 주입" 입니다.
 그리고 이러한 인스턴스간 관계는 nest runtime에 위임되어 연결되죠.
 
